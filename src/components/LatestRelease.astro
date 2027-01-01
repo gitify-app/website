@@ -34,6 +34,11 @@ const getDownloadLinks = (assets: ReleaseAsset[]): DownloadLinks => {
       isPrimary: true,
     },
     {
+      os: 'Windows',
+      name: 'Windows (Arm64)',
+      url: getAssetLink(/Gitify-Setup-\d+\.\d+\.\d+-arm64\.exe$/g),
+    },
+    {
       os: 'Linux',
       name: 'Linux (AppImage)',
       url: getAssetLink(/Gitify-\d+.\d+.\d+.AppImage/g),
